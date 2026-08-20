@@ -13,3 +13,13 @@ Virtual key pairing:
 ```
 https://tesla.com/_ak/yskwon-wayforyou.github.io
 ```
+
+## OAuth redirect bridge
+
+Tesla Allowed Redirect URI:
+
+```
+https://yskwon-wayforyou.github.io/myt/oauth/callback
+```
+
+This page forwards `?code=&state=` to the app deep link `myt://auth/callback`.
